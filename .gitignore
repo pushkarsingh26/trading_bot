@@ -1,0 +1,11 @@
+# Environment files
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Application logs
+logs/
